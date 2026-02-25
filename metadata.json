@@ -1,0 +1,8 @@
+{
+  "name": "Supermarket Superman",
+  "description": "Your heroic price-saving companion in Hong Kong. Scan or upload photos to defeat high prices at PARKnSHOP, Wellcome, 7-11, JHC, 大生, and 360.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
